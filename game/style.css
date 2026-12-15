@@ -1,0 +1,22 @@
+/* Last Shift: Night Bike Shop — page shell. The game itself is one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b0e1a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { line-height: 0; }
+#game {
+  width: min(1152px, 100vw);
+  height: auto;
+  aspect-ratio: 1152 / 720;
+  display: block;
+  background: #141a2e;
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
